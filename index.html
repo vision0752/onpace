@@ -4,6 +4,31 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>OnPace: 페이스메이커 (Walk & Run Pacer) - 공식 웹사이트</title>
+
+  <!-- App Store 정보 -->
+  <meta name="apple-itunes-app" content="app-id=6836736180">
+  <meta name="description" content="OnPace: Walk & Run Pacer — 목표 페이스와의 실시간 시차(Δ), 필요 페이스, 음성 코칭, Apple Watch 단독 운동을 지원하는 러닝 페이스메이커. 회원가입·광고·추적 없이 모든 기록은 내 기기와 개인 iCloud에만 보관됩니다. 무료로 다운로드하고 App Store에서 만나보세요.">
+  <meta name="theme-color" content="#0A0D14">
+  <link rel="canonical" href="https://vision0752.github.io/onpace/">
+
+  <!-- Open Graph (SNS 공유 미리보기) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OnPace">
+  <meta property="og:title" content="OnPace: 페이스메이커 (Walk &amp; Run Pacer)">
+  <meta property="og:description" content="목표 페이스를 달성하는 가장 확실한 러닝 파트너. 실시간 시차(Δ) 안내, 음성 코칭, Apple Watch 단독 운동. 광고·추적·회원가입 없는 개인정보 보호 설계. App Store에서 무료로 다운로드하세요.">
+  <meta property="og:url" content="https://vision0752.github.io/onpace/">
+  <meta property="og:image" content="https://vision0752.github.io/onpace/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OnPace: Walk &amp; Run Pacer — 목표 페이스를 달성하는 러닝 파트너">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OnPace: 페이스메이커 (Walk &amp; Run Pacer)">
+  <meta name="twitter:description" content="실시간 시차(Δ)와 필요 페이스 안내, Apple Watch 단독 운동, 광고·추적 없는 러닝 페이스메이커. App Store에서 무료로 다운로드하세요.">
+  <meta name="twitter:image" content="https://vision0752.github.io/onpace/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -233,6 +258,96 @@
     }
     .footer-links a:hover { color: #fff; }
 
+    /* App Store 다운로드 버튼 */
+    .appstore-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      background: #000;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 14px;
+      padding: 0.7rem 1.3rem;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    }
+    .appstore-btn:hover {
+      transform: translateY(-2px);
+      background: #111318;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+    }
+    .appstore-btn svg {
+      width: 26px;
+      height: 26px;
+      flex: none;
+      fill: #fff;
+    }
+    .appstore-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      line-height: 1.15;
+    }
+    .appstore-small {
+      font-size: 0.62rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: #E5E7EB;
+    }
+    .appstore-large {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+    /* 상단 내비게이션용 축소 버전 */
+    .appstore-btn.nav-cta {
+      padding: 0.4rem 0.75rem;
+      border-radius: 11px;
+      gap: 0.45rem;
+      box-shadow: none;
+    }
+    .appstore-btn.nav-cta svg { width: 17px; height: 17px; }
+    .appstore-btn.nav-cta .appstore-small { font-size: 0.48rem; }
+    .appstore-btn.nav-cta .appstore-large { font-size: 0.82rem; }
+    /* 히어로 다운로드 버튼 */
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.9rem;
+    }
+    .hero .appstore-btn {
+      padding: 0.85rem 1.7rem;
+      border-radius: 16px;
+    }
+    .hero .appstore-btn svg { width: 30px; height: 30px; }
+    .hero .appstore-small { font-size: 0.68rem; }
+    .hero .appstore-large { font-size: 1.2rem; }
+    .cta-btn.secondary {
+      background: transparent;
+      border: 1px solid var(--surface-border);
+      color: var(--text-main);
+      box-shadow: none;
+    }
+    .cta-btn.secondary:hover {
+      background: var(--surface);
+      transform: none;
+    }
+
+    @media (max-width: 780px) {
+      .nav-container { padding: 0.75rem 1rem; }
+      .nav-links { display: none; }
+      .nav-right { gap: 0.6rem; }
+      .logo-badge { display: none; }
+      .hero { padding: 3.5rem 1.25rem 2.5rem; }
+      .hero h1 { font-size: 2rem; }
+      .hero p { font-size: 1.08rem; }
+      .hero-actions { gap: 0.75rem; }
+    }
+
     /* 다국어 숨김/보임 클래스 */
     .lang-en { display: none; }
     html[lang="en"] .lang-ko { display: none !important; }
@@ -253,6 +368,13 @@
           <li><a href="#support"><span class="lang-ko">고객 지원</span><span class="lang-en">Support</span></a></li>
           <li><a href="#privacy"><span class="lang-ko">개인정보처리방침</span><span class="lang-en">Privacy</span></a></li>
         </ul>
+        <a class="appstore-btn nav-cta" href="https://apps.apple.com/app/id6836736180" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16.365 1.43c0 1.14-.417 2.2-1.25 3.18-.99 1.16-2.16 1.83-3.44 1.73a3.9 3.9 0 0 1-.03-.43c0-1.1.47-2.27 1.3-3.22.42-.48.95-.88 1.6-1.2.65-.32 1.26-.5 1.8-.53.02.16.02.31.02.47zM20.5 17.06c-.34.78-.5 1.12-.94 1.81-.61.96-1.47 2.16-2.54 2.17-.95.01-1.19-.62-2.48-.61-1.29.01-1.56.63-2.51.62-1.07-.01-1.88-1.09-2.49-2.05-1.71-2.71-1.89-5.89-.83-7.57.75-1.2 1.94-1.9 3.06-1.9 1.13 0 1.85.62 2.79.62.91 0 1.47-.62 2.78-.62 1 0 2.06.54 2.81 1.48-2.47 1.35-2.07 4.88.35 5.45z"/></svg>
+          <span class="appstore-text">
+            <span class="appstore-small"><span class="lang-ko">App Store에서</span><span class="lang-en">Download on the</span></span>
+            <span class="appstore-large"><span class="lang-ko">다운로드</span><span class="lang-en">App Store</span></span>
+          </span>
+        </a>
         <div class="lang-switcher">
           <button class="lang-btn active" id="btn-ko" onclick="switchLang('ko')">KO</button>
           <button class="lang-btn" id="btn-en" onclick="switchLang('en')">EN</button>
@@ -270,18 +392,36 @@
       <div class="lang-ko">
         <h1>목표 페이스를 달성하는<br>가장 확실한 러닝 파트너</h1>
         <p>목표보다 얼마나 앞서거나 뒤처졌는지 실시간 시차(Δ Delta)와 필요한 페이스를 직관적으로 안내합니다. Apple Watch, 잠금화면 라이브 액티비티, 음성 코칭과 함께 달려보세요.</p>
-        <a href="#support" class="cta-btn">
-          <span>고객 지원 & FAQ 살펴보기</span>
-        </a>
+        <div class="hero-actions">
+          <a class="appstore-btn" href="https://apps.apple.com/app/id6836736180" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16.365 1.43c0 1.14-.417 2.2-1.25 3.18-.99 1.16-2.16 1.83-3.44 1.73a3.9 3.9 0 0 1-.03-.43c0-1.1.47-2.27 1.3-3.22.42-.48.95-.88 1.6-1.2.65-.32 1.26-.5 1.8-.53.02.16.02.31.02.47zM20.5 17.06c-.34.78-.5 1.12-.94 1.81-.61.96-1.47 2.16-2.54 2.17-.95.01-1.19-.62-2.48-.61-1.29.01-1.56.63-2.51.62-1.07-.01-1.88-1.09-2.49-2.05-1.71-2.71-1.89-5.89-.83-7.57.75-1.2 1.94-1.9 3.06-1.9 1.13 0 1.85.62 2.79.62.91 0 1.47-.62 2.78-.62 1 0 2.06.54 2.81 1.48-2.47 1.35-2.07 4.88.35 5.45z"/></svg>
+            <span class="appstore-text">
+              <span class="appstore-small"><span class="lang-ko">App Store에서</span><span class="lang-en">Download on the</span></span>
+              <span class="appstore-large"><span class="lang-ko">다운로드</span><span class="lang-en">App Store</span></span>
+            </span>
+          </a>
+          <a href="#support" class="cta-btn secondary">
+            <span class="lang-ko">고객 지원 &amp; FAQ</span><span class="lang-en">Support &amp; FAQ</span>
+          </a>
+        </div>
       </div>
 
       <!-- English Hero -->
       <div class="lang-en">
         <h1>The Most Accurate Running Partner<br>to Hit Your Goal Pace</h1>
         <p>Real-time time delta (Δ) and required pace guidance telling you exactly how far ahead or behind your goal you are. Run smarter with Apple Watch, Lock Screen Live Activities, and voice coaching.</p>
-        <a href="#support" class="cta-btn">
-          <span>Support & FAQ</span>
-        </a>
+        <div class="hero-actions">
+          <a class="appstore-btn" href="https://apps.apple.com/app/id6836736180" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16.365 1.43c0 1.14-.417 2.2-1.25 3.18-.99 1.16-2.16 1.83-3.44 1.73a3.9 3.9 0 0 1-.03-.43c0-1.1.47-2.27 1.3-3.22.42-.48.95-.88 1.6-1.2.65-.32 1.26-.5 1.8-.53.02.16.02.31.02.47zM20.5 17.06c-.34.78-.5 1.12-.94 1.81-.61.96-1.47 2.16-2.54 2.17-.95.01-1.19-.62-2.48-.61-1.29.01-1.56.63-2.51.62-1.07-.01-1.88-1.09-2.49-2.05-1.71-2.71-1.89-5.89-.83-7.57.75-1.2 1.94-1.9 3.06-1.9 1.13 0 1.85.62 2.79.62.91 0 1.47-.62 2.78-.62 1 0 2.06.54 2.81 1.48-2.47 1.35-2.07 4.88.35 5.45z"/></svg>
+            <span class="appstore-text">
+              <span class="appstore-small"><span class="lang-ko">App Store에서</span><span class="lang-en">Download on the</span></span>
+              <span class="appstore-large"><span class="lang-ko">다운로드</span><span class="lang-en">App Store</span></span>
+            </span>
+          </a>
+          <a href="#support" class="cta-btn secondary">
+            <span class="lang-ko">고객 지원 &amp; FAQ</span><span class="lang-en">Support &amp; FAQ</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -444,6 +584,7 @@
         <ul>
           <li><strong>Apple MapKit</strong>: 지도 타일 표시 및 기본 도보 경로 계산에 사용됩니다. Apple에 전달되는 좌표는 개인 신원과 결합되지 않습니다.</li>
           <li><strong>Google Maps SDK</strong>: 설정에서 'Google 지도'를 선택한 경우에만 지도 표시를 위해 사용됩니다. Google의 개인정보처리방침을 따릅니다.</li>
+          <li><strong>Apple App Store (인앱 구매)</strong>: <em>OnPace Pro</em>와 같은 인앱 구매 결제는 Apple App Store가 직접 처리하며, 개발자는 카드 번호 등 결제 수단 정보를 수집하거나 보관하지 않습니다.</li>
         </ul>
 
         <h3>4. 이용자의 권리</h3>
@@ -477,6 +618,7 @@
         <ul>
           <li><strong>Apple Maps (MapKit)</strong>: Map display, walking route calculations, and region naming on share cards. Processed by Apple without linking to personal identity.</li>
           <li><strong>Google Maps SDK</strong>: Used only when Google Maps is explicitly selected in Settings for rendering map tiles. Subject to Google Privacy Policy.</li>
+          <li><strong>Apple App Store (In-App Purchases)</strong>: In-App Purchases such as <em>OnPace Pro</em> are processed directly by the Apple App Store. The developer does not collect or store any payment details, including card numbers.</li>
         </ul>
 
         <h3>4. User Rights & Data Deletion</h3>
